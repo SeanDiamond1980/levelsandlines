@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Levels + Lines · Financing introduction</title>
+<meta name="robots" content="noindex,nofollow">
+<base href="/financingintro/">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap">
+<style>:root{--ink:#000000;--white:#FFFFFF;--gold:#FEC780;--grey:#ACB2B5;--marine:#BED2D3;--body:#FFFFFF;--line:rgba(254,199,128,0.45)}
+body{font-family:'Space Grotesk',Arial,sans-serif;color:#FFFFFF}
+section{background:var(--ink);padding:96px 128px 160px;display:flex;flex-direction:column;box-sizing:border-box}
+.gold{color:var(--gold)}
+.eyebrow{font-size:24px;letter-spacing:0.3em;text-transform:uppercase;color:var(--gold);text-align:center;margin:0}
+.title{font-size:64px;font-weight:700;text-transform:uppercase;text-align:center;margin:16px 0 12px;line-height:1.08}
+.lede{font-size:28px;line-height:1.4;color:var(--white);text-align:center;margin:0 auto 40px;max-width:1400px}
+.tag{background:var(--gold);color:#000;font-weight:700;font-size:24px;letter-spacing:0.1em;padding:6px 14px;text-transform:uppercase;margin:0}
+.brand{position:absolute;right:128px;bottom:52px;width:150px;height:48px;display:flex;align-items:center;gap:12px}
+.brand .s{width:48px;height:48px}
+.brand .w{width:90px;height:48px;object-fit:contain}
+.cover{padding:0;background:#000}
+.cover .bg{position:absolute;left:0;top:0;width:1920px;height:1080px;object-fit:cover}
+.cover .shade{position:absolute;left:0;top:0;width:1920px;height:1080px;background:linear-gradient(90deg,#000 0%,rgba(0,0,0,0.9) 42%,rgba(0,0,0,0) 82%)}
+.cover .copy{position:absolute;left:128px;top:110px;width:1000px;display:flex;flex-direction:column}
+.cover .logo{display:flex;align-items:center;gap:18px;margin-bottom:40px}
+.cover .logo .s{width:64px;height:64px}
+.cover .logo .w{width:128px;height:64px;object-fit:contain}
+.cover h1{font-size:64px;font-weight:700;line-height:1.06;text-transform:uppercase;margin:0}
+.cover .rule{width:64px;height:3px;background:var(--gold);margin:32px 0 28px}
+.cover .body{font-size:30px;line-height:1.45;color:var(--white);max-width:820px;margin:0}
+.cover .prep{font-size:24px;letter-spacing:0.3em;color:var(--gold);text-transform:uppercase;margin:48px 0 0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:36px}
+.card{border:1px solid var(--line);padding:32px 34px;display:flex;flex-direction:column;gap:14px}
+.card .who{font-size:24px;letter-spacing:0.2em;text-transform:uppercase;color:var(--gold);margin:0}
+.card h3{font-size:38px;font-weight:700;text-transform:uppercase;color:var(--white);margin:0}
+.card .txt{font-size:26px;line-height:1.4;color:var(--body);margin:0}
+.duo{margin-top:40px;border-top:1px solid var(--line);padding-top:28px;display:grid;grid-template-columns:repeat(2,1fr);gap:60px;padding-right:200px}
+.duo h3{font-size:28px;font-weight:700;text-transform:uppercase;margin:0 0 8px}
+.duo .txt{font-size:24px;line-height:1.4;color:var(--white);margin:0}
+.pic{position:relative}
+.pic .label{position:absolute;left:24px;bottom:24px;background:#000;color:#fff;font-size:24px;font-weight:600;letter-spacing:0.1em;padding:10px 16px;text-transform:uppercase;border:1px solid var(--gold);margin:0}
+.ba{display:grid;grid-template-columns:808px 808px;gap:48px}
+.ba .pic{width:808px;height:455px}
+.ba .pic img{width:808px;height:455px;object-fit:cover}
+.pwrap{display:flex;gap:56px;margin-top:28px}
+.pwrap .pic{width:880px;height:492px;flex:0 0 auto}
+.pwrap .pic img{width:880px;height:492px;object-fit:cover}
+.pcol{flex:1;display:flex;flex-direction:column;gap:26px}
+.pcol .k{font-size:24px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:var(--gold);margin:0 0 8px}
+.pcol .v{font-size:26px;line-height:1.38;color:var(--body);margin:0}
+.pcol ol{margin:0;padding-left:34px;font-size:24px;line-height:1.36;color:var(--body)}
+.pcol li{margin:0 0 10px}
+.foot{position:absolute;left:128px;bottom:58px;width:1400px;font-size:26px;margin:0}
+.foot a{color:var(--gold)}
+.cards4{display:grid;grid-template-columns:repeat(4,1fr);gap:28px}
+.cards4 .card{padding:30px 28px;gap:12px}
+.cards4 .num{font-size:24px;font-weight:700;letter-spacing:0.2em;color:var(--gold);margin:0}
+.cards4 h3{font-size:30px;line-height:1.15}
+.cards4 .txt{font-size:24px}
+.band{margin-top:48px;border-top:1px solid var(--line);padding-top:32px;display:flex;gap:56px;align-items:flex-start;padding-right:200px}
+.band h3{font-size:24px;font-weight:700;letter-spacing:0.2em;text-transform:uppercase;color:var(--gold);margin:0;width:420px;flex:0 0 auto}
+.band .txt{font-size:26px;line-height:1.42;color:var(--white);margin:0}
+.offerhead{display:flex;align-items:center;gap:22px;margin:24px 0 36px}
+.offerhead h2{font-size:60px;font-weight:700;text-transform:uppercase;margin:0}
+.pilot{display:grid;grid-template-columns:720px 1fr;gap:80px;border-top:1px solid var(--line);padding-top:52px}
+.free{font-size:96px;font-weight:700;color:var(--gold);line-height:1;margin:0}
+.freesub{font-size:28px;letter-spacing:0.12em;color:var(--grey);font-weight:600;text-transform:uppercase;margin:12px 0 0}
+.pilot .txt{font-size:28px;line-height:1.45;color:var(--white);margin:24px 0 0}
+.pilot h3{font-size:24px;letter-spacing:0.2em;text-transform:uppercase;color:var(--gold);margin:0 0 14px}
+.pilot ul{margin:0 0 28px;padding-left:34px;color:var(--white);font-size:26px;line-height:1.42}
+.pilot li{margin:0 0 10px}
+.pilot .note{font-size:24px;line-height:1.4;color:var(--grey);margin:4px 0 0}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:28px}
+.step{border-top:3px solid var(--gold);padding-top:22px;display:flex;flex-direction:column;gap:6px}
+.step .when{font-size:44px;font-weight:700;color:var(--gold);margin:0;line-height:1.1}
+.step .what{font-size:26px;font-weight:700;text-transform:uppercase;letter-spacing:0.06em;margin:0}
+.step .dur{font-size:24px;color:var(--grey);margin:0}
+.step.last{border-top-color:#fff}
+.measure{margin-top:64px}
+.measure .k{font-size:24px;font-weight:700;letter-spacing:0.3em;text-transform:uppercase;color:var(--gold);margin:0 0 20px}
+.mgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:28px}
+.m{border:1px solid var(--line);padding:26px 28px;font-size:28px;font-weight:600;text-transform:uppercase;letter-spacing:0.04em;color:var(--white);margin:0}
+.contact{position:absolute;left:128px;bottom:58px;width:1400px;font-size:24px;color:var(--grey);margin:0}
+.vframe{position:relative;width:1280px;height:600px;border:1px solid var(--line);background:var(--ink);margin:12px auto 0;box-sizing:border-box}
+.vframe{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px}
+.vframe .ph{font-size:44px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;text-align:center;margin:0}
+.vframe .ph a{color:var(--gold)}
+.vframe .ph2{font-size:24px;letter-spacing:0.14em;text-transform:uppercase;color:var(--grey);text-align:center;margin:0}
+.cap{font-size:24px;color:var(--grey);text-align:center;margin:20px 0 0}
+.cap a{color:var(--gold)}
+.statement{background:var(--ink);justify-content:center;padding:128px 160px}
+.statement .eyebrow2{font-size:24px;font-weight:700;letter-spacing:0.3em;text-transform:uppercase;color:var(--gold);margin:0 0 28px}
+.statement h2{font-size:96px;font-weight:700;text-transform:uppercase;line-height:1.05;color:var(--white);margin:0}
+.statement .sub{font-size:44px;line-height:1.3;color:var(--white);margin:40px 0 0;max-width:1400px}
+.cv{background:var(--ink);padding:96px 128px 128px}
+.cvtop{display:flex;justify-content:space-between;align-items:center}
+.cvtop .logo{display:flex;align-items:center;gap:18px}
+.cvtop .logo .s{width:56px;height:56px}
+.cvtop .logo .w{width:112px;height:56px;object-fit:contain}
+.cvprep{font-size:24px;letter-spacing:0.3em;text-transform:uppercase;color:var(--gold);margin:0}
+.cvh{font-size:84px;font-weight:700;text-transform:uppercase;line-height:1.05;color:var(--white);margin:96px 0 80px}
+.eq{display:flex;align-items:center;gap:28px}
+.term{display:flex;flex-direction:column;gap:18px;width:480px;flex:0 0 auto}
+.term img{width:480px;height:330px;object-fit:cover;border:1px solid var(--line);box-sizing:border-box}
+.term.res img{border:3px solid var(--gold)}
+.term .lbl{font-size:24px;font-weight:600;letter-spacing:0.2em;text-transform:uppercase;color:var(--white);margin:0}
+.term .lbl.gold{color:var(--gold)}
+.op{font-size:72px;font-weight:700;color:var(--gold);text-align:center;width:56px;margin:0 0 42px}
+.vs{display:grid;grid-template-columns:808px 808px;gap:48px;margin-top:24px}
+.vs .side{display:flex;flex-direction:column;gap:20px}
+.vs .pic{width:808px;height:360px}
+.vs .pic img{width:808px;height:360px;object-fit:cover;border:1px solid var(--line);box-sizing:border-box}
+.vs .v{font-size:28px;line-height:1.38;color:var(--white);margin:0}
+.ask{margin:40px 0 0;border-top:1px solid var(--line);padding-top:32px;font-size:40px;font-weight:700;line-height:1.2;text-transform:uppercase;text-align:center;color:var(--white)}
+.cards4.three{grid-template-columns:repeat(3,1fr)}
+.flow{display:flex;align-items:stretch;gap:24px}
+.flow .card{width:480px;flex:0 0 auto;box-sizing:border-box}
+.flow .card h3{font-size:32px;line-height:1.15}
+.flow .arw{width:64px;height:32px;background:var(--gold);align-self:center;flex:0 0 auto}
+.mid{justify-content:center}
+.cards4.three .card{padding:44px 40px;gap:16px}
+.cards4.three .num{font-size:56px;letter-spacing:0;line-height:1}
+.cards4.three h3{font-size:38px}
+.cards4.three .txt{font-size:28px}
+.cards4.three.two{grid-template-columns:repeat(2,1fr)}
+.fine{font-size:24px;color:var(--grey);text-align:center;margin:40px 0 0}
+.term2{width:480px;height:330px;border:1px solid var(--line);display:flex;flex-direction:column;justify-content:center;align-items:center;gap:14px;box-sizing:border-box;flex:0 0 auto;padding:0 28px}
+.term2 .big{font-size:40px;font-weight:700;text-transform:uppercase;line-height:1.1;text-align:center;color:var(--white);margin:0}
+.term2 .sm{font-size:24px;line-height:1.35;text-align:center;color:var(--grey);margin:0}
+.term2.res{border:3px solid var(--gold)}
+.term2.res .big{color:var(--gold)}
+.vs2{display:grid;grid-template-columns:repeat(2,1fr);gap:48px;margin-top:24px}
+.vs2 .card{padding:44px 44px}
+.vs2 .card .txt{font-size:30px;line-height:1.4}
+.cards .card .how{font-size:24px;line-height:1.4;color:var(--grey);margin:0}
+.pw2{display:flex;gap:48px;margin-top:28px}
+.pw2 .pic{width:1000px;height:563px;flex:0 0 auto}
+.pw2 .pic img{width:1000px;height:563px;object-fit:cover;border:1px solid var(--line);box-sizing:border-box}
+.pw2 .col{flex:1;display:flex;flex-direction:column;gap:18px}
+.pw2 .col img{width:616px;height:461px;object-fit:cover;border:1px solid var(--line);box-sizing:border-box}
+.pw2 .col .v{font-size:26px;line-height:1.38;color:var(--white);margin:0}
+.term .term2{width:480px;height:330px}
+.fine.left{text-align:left}
+.bgimg .bg{position:absolute;left:0;top:0;width:1920px;height:1080px;object-fit:cover}
+.bgimg .shade{position:absolute;left:0;top:0;width:1920px;height:1080px;background:linear-gradient(90deg,#000000 0%,rgba(0,0,0,0.88) 45%,rgba(0,0,0,0.25) 100%)}
+.bgimg .sub{max-width:1000px}
+.stext{position:relative;display:flex;flex-direction:column}
+.prev{display:flex;gap:96px;align-items:center}
+.ptxt{flex:1;display:flex;flex-direction:column;gap:28px}
+.ptxt .eyebrow,.ptxt .title{text-align:left}
+.ptxt .title{margin:0 0 12px}
+.ptxt .k{font-size:24px;font-weight:700;letter-spacing:0.2em;text-transform:uppercase;color:var(--gold);margin:0 0 8px}
+.ptxt .v{font-size:30px;line-height:1.38;color:var(--white);margin:0}
+.vid{position:relative;width:456px;height:768px;flex:0 0 auto;border:1px solid var(--line);box-sizing:border-box}
+
+.cover .copy{width:1060px}
+.cover .shade{background:linear-gradient(90deg,#000 0%,rgba(0,0,0,0.92) 40%,rgba(0,0,0,0.15) 85%)}
+.cover h1{font-size:84px}
+.kick{font-size:24px;font-weight:700;letter-spacing:0.3em;text-transform:uppercase;color:var(--gold);margin:0 0 24px}
+.top{justify-content:flex-start}
+.lvls{display:grid;grid-template-columns:repeat(3,1fr);gap:36px;margin-top:8px}
+.lv{display:flex;flex-direction:column;gap:14px}
+.lv img{width:530px;height:300px;object-fit:cover;border:1px solid var(--line);box-sizing:border-box}
+.lv .num{font-size:24px;font-weight:700;letter-spacing:0.2em;text-transform:uppercase;color:var(--gold);margin:0}
+.lv h3{font-size:36px;font-weight:700;text-transform:uppercase;margin:0;color:var(--white)}
+.lv .txt{font-size:24px;line-height:1.4;color:var(--white);margin:0}
+.lv .need{font-size:24px;line-height:1.4;color:var(--grey);margin:0;border-top:1px solid var(--line);padding-top:12px}
+.specs{display:grid;grid-template-columns:repeat(2,1fr);gap:28px 40px}
+.spec .big{font-size:56px;font-weight:700;color:var(--gold);margin:0;line-height:1.05}
+.spec .sm{font-size:24px;line-height:1.35;color:var(--white);margin:6px 0 0}
+.own{display:flex;gap:56px;margin-top:20px}
+.own .pic{width:900px;height:560px;flex:0 0 auto}
+.own .pic img{width:900px;height:560px;object-fit:cover;border:1px solid var(--line);box-sizing:border-box}
+.own .col{flex:1;display:flex;flex-direction:column}
+.row{display:flex;gap:28px;align-items:center;border-top:1px solid var(--line);padding:26px 0}
+.row .ic{width:72px;height:72px;color:var(--gold);flex:0 0 auto}
+.row .who{font-size:24px;letter-spacing:0.2em;text-transform:uppercase;color:var(--gold);margin:0 0 6px}
+.row h3{font-size:34px;font-weight:700;text-transform:uppercase;margin:0;color:var(--white)}
+.proof .big6{font-size:260px;font-weight:700;line-height:0.9;color:var(--gold);margin:0}
+.proof .unit{font-size:44px;font-weight:700;text-transform:uppercase;color:var(--white);margin:12px 0 0}
+.model{display:flex;align-items:center;gap:24px;margin-top:20px}
+.model .card{width:380px;flex:0 0 auto;box-sizing:border-box}
+.model .hub{width:360px;height:360px;flex:0 0 auto;border:3px solid var(--gold);border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;box-sizing:border-box;padding:40px}
+.model .hub img{width:96px;height:96px}
+.model .hub h3{font-size:36px;font-weight:700;text-transform:uppercase;text-align:center;margin:0}
+.model .hub .txt{font-size:24px;line-height:1.35;text-align:center;color:var(--white);margin:0}
+.arrs{display:flex;flex-direction:column;gap:18px;align-items:center;flex:0 0 auto}
+.arrs .al{font-size:24px;color:var(--gold);font-weight:600;letter-spacing:0.1em;text-transform:uppercase;margin:0;text-align:center;width:210px;white-space:nowrap}
+.arrs x-shape{width:96px;height:36px;background:var(--gold)}
+.sizes{display:flex;gap:80px;align-items:flex-start;margin-top:8px}
+.sizes svg{width:900px;height:560px;flex:0 0 auto}
+.tiers{flex:1;display:flex;flex-direction:column}
+.tier{border-top:1px solid var(--line);padding:22px 0;display:flex;flex-direction:column;gap:6px}
+.tier .k{font-size:24px;font-weight:700;letter-spacing:0.2em;text-transform:uppercase;color:var(--gold);margin:0}
+.tier h3{font-size:34px;font-weight:700;text-transform:uppercase;margin:0}
+.tier .txt{font-size:24px;line-height:1.35;color:var(--white);margin:0}
+.terms{display:flex;gap:48px;border-top:1px solid var(--line);padding-top:24px;margin-top:4px}
+.terms .t{font-size:28px;font-weight:700;text-transform:uppercase;margin:0}
+.terms .t span{color:var(--gold)}
+.loop{display:flex;justify-content:center;margin-top:8px}
+.loop svg{width:1400px;height:560px}
+.stack{display:flex;flex-direction:column;margin-top:12px}
+.layer{display:grid;grid-template-columns:300px 1fr 560px;gap:48px;align-items:center;border-top:1px solid var(--line);padding:22px 0}
+.layer .k{font-size:40px;font-weight:700;text-transform:uppercase;color:var(--gold);margin:0}
+.layer .v{font-size:26px;line-height:1.38;color:var(--white);margin:0}
+.layer .s{font-size:24px;line-height:1.38;color:var(--grey);margin:0}
+.layer.ours{background:rgba(254,199,128,0.08)}
+.layer .tagline{font-size:24px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:#000;background:var(--gold);padding:4px 12px;margin:10px 0 0;align-self:flex-start}
+.ctab{width:1664px;border-collapse:collapse;margin-top:16px}
+.ctab th{font-size:24px;font-weight:700;letter-spacing:0.2em;text-transform:uppercase;color:var(--gold);text-align:left;padding:0 24px 16px 0;border-bottom:1px solid var(--line)}
+.ctab td{font-size:26px;line-height:1.38;color:var(--white);text-align:left;vertical-align:top;padding:22px 24px 22px 0;border-bottom:1px solid var(--line)}
+.ctab td.n{font-weight:700;text-transform:uppercase;width:440px}
+.ctab td.us{color:var(--gold)}
+.askwrap{display:grid;grid-template-columns:780px 1fr;gap:96px;align-items:start;border-top:1px solid var(--line);padding-top:48px;margin-top:12px}
+.amt{font-size:200px;font-weight:700;color:var(--gold);line-height:0.95;margin:0}
+.amtsub{font-size:28px;letter-spacing:0.12em;color:var(--white);font-weight:600;text-transform:uppercase;margin:20px 0 0}
+.asks{display:flex;flex-direction:column;gap:32px}
+.asks .k{font-size:24px;font-weight:700;letter-spacing:0.2em;text-transform:uppercase;color:var(--gold);margin:0 0 8px}
+.asks .v{font-size:30px;line-height:1.4;color:var(--white);margin:0}
+.steps .step .what{font-size:26px}
+.sbig{display:flex;gap:56px;margin-top:12px}
+.sbig .pic img{object-fit:cover;border:1px solid var(--line);box-sizing:border-box}
+.cards4 .card .who{font-size:24px;letter-spacing:0.2em;text-transform:uppercase;color:var(--gold);margin:0}
+.flow.f4{gap:20px}
+.flow.f4 .card{width:340px;padding:30px 28px}
+.flow.f4 .arw{width:48px;height:28px}
+.flow .amt2{font-size:56px;font-weight:700;color:var(--gold);line-height:1;margin:0}
+.flow.f4 .card h3{font-size:28px}
+.flow.f4 .card .txt{font-size:24px}
+.scale{display:flex;gap:72px;align-items:flex-end;margin-top:8px}
+.scale svg{width:1060px;height:470px;flex:0 0 auto}
+.kfig{flex:1;display:flex;flex-direction:column}
+.kfig .f{border-top:1px solid var(--line);padding:22px 0}
+.kfig .big{font-size:56px;font-weight:700;color:var(--gold);line-height:1;margin:0}
+.kfig .sm{font-size:24px;line-height:1.35;color:var(--white);margin:8px 0 0}
+.names{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;margin-top:48px;max-width:1500px}
+.names .nm{border:1px solid var(--line);background:rgba(0,0,0,0.6);padding:30px 24px;font-size:40px;font-weight:700;text-transform:uppercase;text-align:center;color:var(--white);margin:0}
+.duo2{display:grid;grid-template-columns:repeat(2,1fr);gap:48px;margin-top:8px}
+.duo2 .side{display:flex;flex-direction:column;gap:18px}
+.duo2 img{width:808px;height:360px;object-fit:cover;border:1px solid var(--line);box-sizing:border-box}
+.duo2 .who{font-size:24px;font-weight:700;letter-spacing:0.2em;text-transform:uppercase;color:var(--gold);margin:0}
+.duo2 h3{font-size:38px;font-weight:700;text-transform:uppercase;margin:0;color:var(--white)}
+.duo2 .txt{font-size:26px;line-height:1.4;color:var(--white);margin:0}
+.geo{display:flex;align-items:stretch;gap:24px;margin-top:8px}
+.geo .card{width:480px;flex:0 0 auto;box-sizing:border-box}
+.geo .card .big{font-size:64px;font-weight:700;color:var(--gold);margin:0;line-height:1}
+.geo .arw{width:64px;height:32px;background:var(--gold);align-self:center;flex:0 0 auto}
+.helplist{display:flex;gap:20px;flex-wrap:wrap;margin-top:44px}
+.helplist .chip{border:1px solid var(--gold);padding:12px 22px;font-size:24px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:var(--white);margin:0;background:rgba(0,0,0,0.6)}
+
+
+html,body{margin:0;height:100%;background:#000;overflow:hidden}
+#stage{position:absolute;left:50%;top:50%;width:1920px;height:1080px;transform-origin:0 0}
+#stage section{position:absolute;left:0;top:0;width:1920px;height:1080px;overflow:hidden;opacity:0;pointer-events:none;transition:opacity .4s}
+#stage section.on{opacity:1;pointer-events:auto}
+p,h1,h2,h3{margin-top:0}
+x-shape{display:block}
+x-shape[kind=arrow-right]{clip-path:polygon(0 30%,60% 30%,60% 0,100% 50%,60% 100%,60% 70%,0 70%)}
+x-shape[kind=arrow-left]{clip-path:polygon(100% 30%,40% 30%,40% 0,0 50%,40% 100%,40% 70%,100% 70%)}
+#nav{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);display:flex;gap:10px;z-index:5}
+#nav button{width:12px;height:12px;border-radius:50%;border:1px solid #FEC780;background:transparent;padding:0;cursor:pointer}
+#nav button.on{background:#FEC780}
+.arrow{position:fixed;top:50%;transform:translateY(-50%);z-index:5;background:rgba(0,0,0,.4);color:#FEC780;border:1px solid rgba(254,199,128,.5);font:600 22px 'Space Grotesk',Arial,sans-serif;width:44px;height:44px;border-radius:50%;cursor:pointer}
+#prev{left:16px}#next{right:16px}
+</style></head>
+<body><div id="stage">
+<section id="cover" class="cover">
+<img class="bg" src="assets/room-large.jpg" alt="Rendering of the Large 917 ft² LED room in a loft: an open-plan home with a pool view on the LED walls and floor, with people inside">
+<div class="shade"></div>
+<div class="copy">
+<div class="logo"><img class="s" src="assets/mark.png" alt=""><img class="w" src="assets/wordmark.png" alt="Levels + Lines"></div>
+<h1>Experience your renderings.<br><span class="gold">At full scale.</span></h1>
+<div class="rule"></div>
+<p class="body">LED rooms where anyone can walk through any space, built or unbuilt, at 1:1. Financing our first room in Toronto.</p>
+<p class="prep">Prepared for our banking partners</p>
+</div>
+</section>
+
+<section id="room" class="mid">
+<div class="brand"><img class="s" src="assets/mark.png" alt=""><img class="w" src="assets/wordmark.png" alt="Levels + Lines"></div>
+<p class="eyebrow">The product</p>
+<h2 class="title">One LED room. <span class="gold">Three sizes.</span></h2>
+<p class="lede">A walk-on LED floor and three 11 ft LED walls. One wall and two floor strips roll on wheels, so one person changes the size in 18–24 minutes.</p>
+<div class="lvls">
+<div class="lv"><img src="assets/room-small.jpg" alt="Rendering of the Small 516 ft² LED room in a loft: an open-plan home on the LED walls and floor with people inside, the rolling wall and spare floor carts parked beside it"><p class="num">Small · 516 ft²</p><h3>Every condo room</h3><p class="txt">Bedrooms, living rooms, dining rooms and kitchens.</p></div>
+<div class="lv"><img src="assets/room-medium.jpg" alt="Rendering of the Medium 688 ft² LED room in a loft: an open-plan home on the LED walls and floor with people inside, spare floor carts parked beside it"><p class="num">Medium · 688 ft²</p><h3>Any house kitchen</h3><p class="txt">Plus standard rooms and most open-plan condos.</p></div>
+<div class="lv"><img src="assets/room-large.jpg" alt="Rendering of the Large 917 ft² LED room in a loft: an open-plan home with a pool view on the LED walls and floor, with people inside"><p class="num">Large · 917 ft²</p><h3>Practically every room</h3><p class="txt">In Toronto houses and condos.</p></div>
+</div>
+</section>
+
+<section id="demo" class="mid">
+<div class="brand"><img class="s" src="assets/mark.png" alt=""><img class="w" src="assets/wordmark.png" alt="Levels + Lines"></div>
+<div class="prev">
+<div class="ptxt">
+<p class="eyebrow">The hardware</p>
+<h2 class="title">See the LED <span class="gold">in action.</span></h2>
+<div><p class="k">A walk-on floor</p><p class="v">Every pixel is sealed under clear resin, so shoes, bags and spills can’t damage it.</p></div>
+<div><p class="k">Sharp up close</p><p class="v">P1.9 LED on every surface, so plans and finishes stay true at 1:1.</p></div>
+<div><p class="k">Backed by the factory</p><p class="v">A two-year warranty and a free spares kit from our supplier in Shenzhen.</p></div>
+</div>
+<div class="vid pic"><video poster="assets/demo-still.jpg" src="assets/demo.mp4" autoplay muted loop playsinline alt="An LED floor and LED walls playing 3D demo content of a spaceship over a landing pad" style="width:454px;height:766px;object-fit:cover"></video><p class="label">LED floor + walls · <span class="gold">demo</span></p></div>
+</div>
+</section>
+
+<section id="strategy" class="mid">
+<div class="brand"><img class="s" src="assets/mark.png" alt=""><img class="w" src="assets/wordmark.png" alt="Levels + Lines"></div>
+<p class="eyebrow">The strategy</p>
+<h2 class="title">Every room earns <span class="gold">two ways.</span></h2>
+<div class="model">
+<div class="card"><p class="who">Category 1</p><h3>Developers, landlords + retailers</h3><p class="txt">Pay a monthly lease to have an LED room in their location.</p></div>
+<div class="arrs"><p class="al">Monthly lease</p><x-shape kind="arrow-right"></x-shape></div>
+<div class="hub"><img src="assets/mark.png" alt="Levels + Lines mark"><h3>Levels + Lines</h3><p class="txt">A network of rooms, everywhere</p></div>
+<div class="arrs"><x-shape kind="arrow-left"></x-shape><p class="al">Access fees</p></div>
+<div class="card"><p class="who">Category 2</p><h3>Agents, builders + designers</h3><p class="txt">Pay for access to a room near them.</p></div>
+</div>
+<div class="band">
+<h3>Who’s lined up</h3>
+<p class="txt">Pilots in negotiation with <span class="gold">Elte and Stone Tile</span>. Developers waiting to see the showroom: <span class="gold">Choice, Mattamy, Minto, CentreCourt and Graywood</span>. Agents using it: <span class="gold">Tom Storey and Sam McDadi</span>.</p>
+</div>
+</section>
+
+<section id="ask" class="mid">
+<div class="brand"><img class="s" src="assets/mark.png" alt=""><img class="w" src="assets/wordmark.png" alt="Levels + Lines"></div>
+<p class="eyebrow">The ask</p>
+<h2 class="title">Help us use government programs. <span class="gold">For every room we buy.</span></h2>
+<div class="askwrap">
+<div><p class="amt">$450K</p><p class="amtsub">Our first LED room in Toronto, about $450,000</p></div>
+<div class="asks">
+<div><p class="k">01 · The first room</p><p class="v">Help us take part in government-backed financing programs, such as the Canada Small Business Financing Program, to fund our first LED room. Open by the end of February 2027.</p></div>
+<div><p class="k">02 · Every room after</p><p class="v">Use the same programs for each LED room we buy as developers, landlords and retailers sign on.</p></div>
+<div><p class="k">How it’s repaid</p><p class="v">Monthly leases from Category 1 and access fees from Category 2.</p></div>
+</div>
+</div>
+<p class="contact">Sean Diamond · sean@levelsandlines.com · 416 418 0424 &nbsp;·&nbsp; Michael Smith · msmith@levelsandlines.com · 416 629 1873</p>
+
+</section>
+
+</div>
+<button class="arrow" id="prev" aria-label="Previous slide">‹</button><button class="arrow" id="next" aria-label="Next slide">›</button>
+<div id="nav"></div>
+<script>
+const st=document.getElementById('stage'),ss=[...st.querySelectorAll('section')],nav=document.getElementById('nav');let i=0;
+ss.forEach((s,k)=>{const b=document.createElement('button');b.setAttribute('aria-label','Slide '+(k+1));b.onclick=()=>go(k);nav.appendChild(b)});
+function fit(){const sc=Math.min(innerWidth/1920,innerHeight/1080);st.style.transform=`scale(${sc}) translate(-50%,-50%)`}
+function go(k){i=Math.max(0,Math.min(ss.length-1,k));ss.forEach((s,n)=>s.classList.toggle('on',n==i));[...nav.children].forEach((b,n)=>b.classList.toggle('on',n==i));history.replaceState(null,'','#'+(i+1))}
+addEventListener('resize',fit);addEventListener('keydown',e=>{if(['ArrowRight','PageDown',' '].includes(e.key))go(i+1);if(['ArrowLeft','PageUp'].includes(e.key))go(i-1)});
+document.getElementById('prev').onclick=()=>go(i-1);document.getElementById('next').onclick=()=>go(i+1);
+let tx=null;addEventListener('touchstart',e=>tx=e.touches[0].clientX);addEventListener('touchend',e=>{if(tx==null)return;const d=e.changedTouches[0].clientX-tx;if(Math.abs(d)>40)go(i+(d<0?1:-1));tx=null});
+fit();go((parseInt(location.hash.slice(1))||1)-1);
+</script></body></html>
